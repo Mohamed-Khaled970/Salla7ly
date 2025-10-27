@@ -9,6 +9,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddDependencies(builder.Configuration);
 
+
 builder.Host.UseSerilog((context, services, configuration) =>
 {
     // Reads Serilog settings from appsettings.json (or other configuration sources)

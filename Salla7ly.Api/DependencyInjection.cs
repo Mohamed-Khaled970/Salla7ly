@@ -74,6 +74,8 @@ namespace Salla7ly.Api
             .UseSqlServerStorage(configuration.GetConnectionString("HangfireConnection")));
 
             services.AddHangfireServer();
+
+
             return services;
         }
         private static IServiceCollection AddAuthConfig(this IServiceCollection services, IConfiguration configuration)
